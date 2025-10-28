@@ -1,0 +1,35 @@
+class Lab1 {
+// lab note 1-0
+// lab note 1-1
+// lab note 1-2
+// lab note 1-3
+// lab note 1-4
+  int v1x0 = 0;
+  int v1x1 = 1;
+  int v1x2 = 2;
+  int v1x3 = 3;
+  int v1x4 = 4;
+  int v1x5 = 5;
+  int v1x6 = 6;
+  int v1x7 = 7;
+  int v1x8 = 8;
+  int v1x9 = 9;
+  int v1x10 = 10;
+  int v1x11 = 11;
+  int v1x12 = 12;
+  int v1x13 = 13;
+  int v1x14 = 14;
+  int v1x15 = 15;
+  int v1x16 = 16;
+  int v1x17 = 17;
+  int v1x18 = 18;
+  int v1x19 = 19;
+  int v1x20 = 20;
+  int v1x21 = 21;
+  int v1x22 = 22;
+  int v1x23 = 23;
+  int v1x24 = 24;
+  int v1x25 = 25;
+  int v1x26 = 26;
+  int v1x27 = 27;
+}
